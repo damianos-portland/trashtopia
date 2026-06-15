@@ -1,0 +1,23 @@
+# Render Blueprint — deploy with: New → Blueprint → pick this repo.
+# A persistent disk is required so admin edits + uploads survive deploys
+# (persistent disks need a paid instance type — Starter and up).
+services:
+  - type: web
+    name: trashtopia
+    runtime: node
+    plan: starter
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_VERSION
+        value: "20"
+      - key: DATA_DIR
+        value: /var/data
+      - key: ADMIN_PASSWORD
+        sync: false # set your own in the dashboard
+      - key: ADMIN_SECRET
+        generateValue: true # Render generates a long random secret
+    disk:
+      name: trashtopia-data
+      mountPath: /var/data
+      sizeGB: 1

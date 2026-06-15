@@ -1,0 +1,229 @@
+{
+  "studio": {
+    "name": "TRASHTOPIA STUDIO",
+    "tagline": "Multidisciplinary practice based in Athens",
+    "about": "Athens-based architecture and research collective interested in what cities hide, discard, remember and perform. Working across urban research, scenography and speculative design, we explore the infrastructures, ecologies, rituals and narratives that shape contemporary life — using architecture not only as a form of construction, but as a way of reading, exposing and reimagining the world around us.",
+    "city": "Athens, GR",
+    "instagram": "https://instagram.com/trashtopia.studio",
+    "email": "hello@trashtopia.studio",
+    "heroImage": "/hero.jpg",
+    "team": [
+      {
+        "name": "Mary Alani",
+        "role": "Architect & designer",
+        "bio": "Architect and designer based in Athens, working across architecture, urban research, scenography, videography and material experimentation. She graduated from the School of Architecture of the National Technical University of Athens (NTUA) in 2026 and studied at Technische Universität Berlin through the Erasmus Exchange Programme in 2023–2024. She has also collaborated with the Universitat Politècnica de València on an intensive programme on the regeneration of historic neighbourhoods. Her work explores overlooked urban landscapes, collective memory, ecological processes and the hidden systems that shape contemporary cities.",
+        "links": [
+          {
+            "label": "LinkedIn",
+            "url": "http://www.linkedin.com/in/mary-alani-a1b012197"
+          },
+          {
+            "label": "Instagram",
+            "url": ""
+          },
+          {
+            "label": "CV",
+            "url": ""
+          }
+        ]
+      },
+      {
+        "name": "Anna Maria Thalassinou",
+        "role": "Architect & designer",
+        "bio": "Architect and designer based in Athens, working across architecture, urban research, animation, comics and speculative storytelling. She graduated from the School of Architecture of the National Technical University of Athens (NTUA) in 2026 and studied at École nationale supérieure d'architecture de Paris-La Villette through the Erasmus Exchange Programme in 2023–2024. Her practice is shaped by an interest in utopian and critical architecture, visual narratives and fictional worlds, exploring how drawing and animation can reveal, question and reimagine contemporary urban life.",
+        "links": [
+          {
+            "label": "LinkedIn",
+            "url": ""
+          },
+          {
+            "label": "Instagram",
+            "url": ""
+          },
+          {
+            "label": "CV",
+            "url": ""
+          }
+        ]
+      },
+      {
+        "name": "Nefeli Kantemnidi",
+        "role": "Architect & designer",
+        "bio": "Architect and designer based in Athens, working across architecture, model making, scenography, objects and visual communication. She graduated from the School of Architecture of the National Technical University of Athens (NTUA) in 2026 and studied at Technische Universität Berlin through the Erasmus Exchange Programme in 2023–2024. Her practice is strongly shaped by hands-on experimentation, using materials, models, posters and spatial objects as tools to construct atmospheres, narratives and physical experiences.",
+        "links": [
+          {
+            "label": "Instagram",
+            "url": ""
+          },
+          {
+            "label": "CV",
+            "url": ""
+          }
+        ]
+      }
+    ],
+    "publications": [
+      {
+        "date": "2026 / 06",
+        "title": "Trashtopia: Follow the Dirt",
+        "outlet": "Archisearch",
+        "url": "https://www.archisearch.gr/student-works/trashtopia-follow-the-dirt-diplomatiki-egrasia-apo-tis-mary-alani-anna-maria-thalassinou-nefeli-kantemnidi/"
+      },
+      {
+        "date": "2025 / 03",
+        "title": "(In) the Metro Again",
+        "outlet": "Exhibition · School of Architecture (NTUA) — Kypseli Municipal Market, Athens",
+        "url": ""
+      }
+    ]
+  },
+  "projects": [
+    {
+      "slug": "follow-the-dirt",
+      "n": "01",
+      "title": "Trashtopia: Follow the Dirt",
+      "emoji": "🗑️🚛",
+      "color": "#c6ff00",
+      "status": "live",
+      "year": "2026",
+      "type": "Diploma Thesis Project",
+      "blurb": "Following the traces of what the city rejects.",
+      "body": "Trashtopia explores Athens through the hidden landscapes of waste, infrastructure and environmental inequality, focusing on the Thriasian Plain, Fyli Landfill and Lake Koumoundourou. The project follows the traces of what the city rejects, transforming its metropolitan “backyard” into a space of observation, learning and collective responsibility.",
+      "creators": [
+        "Mary Alani",
+        "Anna Maria Thalassinou",
+        "Nefeli Kantemnidi"
+      ],
+      "meta": {
+        "context": "Diploma Thesis · School of Architecture, National Technical University of Athens (NTUA)",
+        "date": "February 2026",
+        "supervisor": "Emmanouil Stavrakakis",
+        "advisors": [
+          "Panagiotis Vasilatos",
+          "Stefania Strouza",
+          "Nikos Katsikis"
+        ]
+      },
+      "note": "Presented for non-commercial, academic and portfolio purposes.",
+      "image": "/work/follow-the-dirt.jpg",
+      "links": [
+        {
+          "label": "Archisearch",
+          "url": "https://www.archisearch.gr/student-works/trashtopia-follow-the-dirt-diplomatiki-egrasia-apo-tis-mary-alani-anna-maria-thalassinou-nefeli-kantemnidi/"
+        },
+        {
+          "label": "Full research — English",
+          "url": ""
+        },
+        {
+          "label": "Πλήρης έρευνα — Ελληνικά",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "slug": "the-memory-game",
+      "n": "02",
+      "title": "The Memory Game",
+      "emoji": "🛹🏁",
+      "color": "#ff2e88",
+      "status": "wip",
+      "blurb": "A game of remembering, mis-remembering and play.",
+      "image": "/work/the-memory-game.jpg",
+      "year": "2023",
+      "type": "Studio Project",
+      "creators": [
+        "Mary Alani",
+        "Anna Maria Thalassinou",
+        "Nefeli Kantemnidi"
+      ],
+      "note": "Featured in “(In) the Metro Again” — exhibition by the School of Architecture, NTUA, Kypseli Municipal Market, Athens."
+    },
+    {
+      "slug": "public-scenography-school",
+      "n": "03",
+      "title": "Public Scenography School",
+      "emoji": "🎭🎨",
+      "color": "#15b8d4",
+      "status": "wip",
+      "blurb": "Staging the city as a public classroom.",
+      "image": "/work/public-scenography-school.jpg"
+    },
+    {
+      "slug": "berlin-underground",
+      "n": "04",
+      "title": "Berlin Underground",
+      "emoji": "❤️🕶️",
+      "color": "#ff5e1a",
+      "status": "wip",
+      "blurb": "Notes from below the surface.",
+      "image": "/work/berlin-underground.jpg"
+    },
+    {
+      "slug": "how-to-not-inhabit-domestic-space",
+      "n": "05",
+      "title": "How to (not) inhabit domestic space",
+      "emoji": "𐦂𖨆𐀪𖠋",
+      "color": "#7c5cff",
+      "status": "live",
+      "blurb": "Undoing the rules of the home.",
+      "image": "/work/how-to-not-inhabit-domestic-space.jpg",
+      "year": "2025",
+      "type": "Research Project",
+      "creators": [
+        "Mary Alani"
+      ],
+      "body": "How to (Not) Inhabit Domestic Space examines the home not as a neutral refuge, but as a space where bodies, habits, objects, platforms and desires are constantly organized. The project traces how domestic life is standardized and commercialized, while asking whether other, less obedient forms of inhabitation can emerge.",
+      "meta": {
+        "context": "Research Project · School of Architecture, National Technical University of Athens (NTUA)",
+        "date": "September 2025",
+        "supervisor": "Emmanouil Stavrakakis"
+      },
+      "note": "Presented for non-commercial, academic and portfolio purposes.",
+      "links": [
+        {
+          "label": "Πλήρης έρευνα — Ελληνικά (Calameo)",
+          "url": "https://www.calameo.com/accounts/8245030"
+        },
+        {
+          "label": "Full research — English",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "slug": "superarchitecture",
+      "n": "06",
+      "title": "SUPERARCHITECTURE: Disaster as experiment of society",
+      "emoji": "💥♟️",
+      "color": "#f5d90a",
+      "status": "wip",
+      "blurb": "Catastrophe as a design brief for society.",
+      "image": "/work/superarchitecture.jpg"
+    },
+    {
+      "slug": "harvesting-the-sky",
+      "n": "07",
+      "title": "Harvesting the Sky",
+      "emoji": "🌊☁️",
+      "color": "#34d399",
+      "status": "live",
+      "year": "2023 – 2024",
+      "type": "Studio Project",
+      "blurb": "Multispecies, watery design speculations for the planetary.",
+      "body": "A studio project developed within “Multispecies Correspondences: Watery Design Speculations for the Planetary” — reading water and the sky as shared, more-than-human infrastructures and speculating on how design can respond to a planetary condition.",
+      "creators": [
+        "Mary Alani",
+        "Cecilia Matilde Delcarlo",
+        "Giulia Foscaro",
+        "Nefeli Kantemnidi"
+      ],
+      "meta": {
+        "context": "Studio Project · MA Architecture, Chair for Urban Design and Urbanisation, Technische Universität Berlin",
+        "date": "WiSe 2023/24",
+        "supervisor": "Jörg Stollmann · Jamie-Scott Baxter"
+      },
+      "note": "Presented for non-commercial, academic and portfolio purposes."
+    }
+  ]
+}
